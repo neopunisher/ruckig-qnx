@@ -1,0 +1,75 @@
+== track-hog: rt_ruckig --prio 60 --mode track + cpu_hog prio 20 on cpu0
+cpu_hog: prio 20 FIFO, cpu 0, busy 5.0 ms / idle 5.0 ms for 63 s
+rt_ruckig: Ruckig 0.19.4, 6 DOF, mode track, period 1000 us, deadline 500 us, SCHED_FIFO prio 60, cpu 0, 60 s
+t=  1s  ruckig avg  9.35 max  16.93 us  calc  998  jitter max   7.80 us  wake max  54.08 us  miss 0  [----|#---] [----|-#--] [----|#---] [---#|----] [---#|----] [---#|----] 
+t=  2s  ruckig avg  9.35 max  25.26 us  calc 1000  jitter max  11.54 us  wake max  62.30 us  miss 0  [----|-#--] [----|#---] [---#|----] [--#-|----] [----#----] [----|-#--] 
+t=  3s  ruckig avg 11.55 max  17.68 us  calc 1001  jitter max  12.49 us  wake max  62.33 us  miss 0  [----|-#--] [----#----] [--#-|----] [----#----] [----|-#--] [----#----] 
+t=  4s  ruckig avg 11.45 max  21.69 us  calc 1002  jitter max  10.51 us  wake max  57.10 us  miss 0  [----|-#--] [---#|----] [---#|----] [----|-#--] [----|#---] [--#-|----] 
+t=  5s  ruckig avg  8.84 max  13.78 us  calc 1000  jitter max  10.41 us  wake max  56.48 us  miss 0  [----|#---] [--#-|----] [----#----] [----|-#--] [---#|----] [---#|----] 
+t=  6s  ruckig avg 10.79 max  18.35 us  calc 1002  jitter max   9.81 us  wake max  55.62 us  miss 0  [---#|----] [---#|----] [----|-#--] [----#----] [--#-|----] [----|-#--] 
+t=  7s  ruckig avg 11.67 max  16.83 us  calc 1000  jitter max   6.05 us  wake max  52.43 us  miss 0  [--#-|----] [----#----] [----|-#--] [--#-|----] [----|#---] [----|#---] 
+t=  8s  ruckig avg 11.92 max  17.80 us  calc 1005  jitter max   8.02 us  wake max  54.99 us  miss 0  [--#-|----] [----|#---] [----#----] [---#|----] [----|-#--] [---#|----] 
+t=  9s  ruckig avg  8.53 max  14.64 us  calc 1001  jitter max   8.43 us  wake max  55.20 us  miss 0  [--#-|----] [----|-#--] [---#|----] [----#----] [----|#---] [--#-|----] 
+t= 10s  ruckig avg 11.52 max  19.00 us  calc 1001  jitter max   7.84 us  wake max  55.03 us  miss 0  [---#|----] [----|#---] [--#-|----] [----|-#--] [--#-|----] [----|#---] 
+t= 11s  ruckig avg 11.68 max  20.26 us  calc 1001  jitter max  12.42 us  wake max  58.40 us  miss 0  [----|#---] [----#----] [---#|----] [----|#---] [--#-|----] [----|-#--] 
+t= 12s  ruckig avg 11.91 max  19.60 us  calc 1000  jitter max  11.39 us  wake max  58.41 us  miss 0  [----|-#--] [---#|----] [----|#---] [---#|----] [----|#---] [---#|----] 
+t= 13s  ruckig avg 12.27 max  22.38 us  calc 1002  jitter max  14.19 us  wake max  59.63 us  miss 0  [----|-#--] [--#-|----] [----|-#--] [--#-|----] [----|-#--] [--#-|----] 
+t= 14s  ruckig avg  8.80 max  15.19 us  calc 1001  jitter max  10.39 us  wake max  56.05 us  miss 0  [----|-#--] [---#|----] [----|#---] [---#|----] [----#----] [----#----] 
+t= 15s  ruckig avg  9.54 max  16.35 us  calc 1001  jitter max  10.83 us  wake max  56.77 us  miss 0  [----|#---] [---#|----] [----#----] [----|#---] [---#|----] [----|-#--] 
+t= 16s  ruckig avg 10.26 max  23.12 us  calc 1000  jitter max  12.96 us  wake max  59.02 us  miss 0  [----#----] [----|#---] [--#-|----] [----|-#--] [--#-|----] [----|#---] 
+t= 17s  ruckig avg 11.39 max  20.99 us  calc 1001  jitter max 397.90 us  wake max 445.82 us  miss 0  [---#|----] [----|-#--] [--#-|----] [----#----] [----|#---] [--#-|----] 
+t= 18s  ruckig avg 12.78 max  18.03 us  calc 1001  jitter max   7.66 us  wake max  53.62 us  miss 0  [--#-|----] [----|-#--] [----#----] [--#-|----] [----|-#--] [---#|----] 
+t= 19s  ruckig avg 10.21 max  20.97 us  calc 1001  jitter max  10.02 us  wake max  57.27 us  miss 0  [--#-|----] [----|#---] [----|#---] [--#-|----] [----|#---] [----|#---] 
+t= 20s  ruckig avg 11.22 max  18.64 us  calc 1001  jitter max   7.67 us  wake max  54.30 us  miss 0  [---#|----] [---#|----] [----|-#--] [----#----] [--#-|----] [----|#---] 
+t= 21s  ruckig avg 11.75 max  17.49 us  calc 1001  jitter max   7.48 us  wake max  53.28 us  miss 0  [----#----] [--#-|----] [----|#---] [----|-#--] [---#|----] [---#|----] 
+t= 22s  ruckig avg  9.17 max  14.78 us  calc 1001  jitter max   8.07 us  wake max  54.68 us  miss 0  [----|#---] [--#-|----] [----#----] [----|-#--] [----#----] [--#-|----] 
+t= 23s  ruckig avg 10.62 max  21.63 us  calc 1002  jitter max   8.76 us  wake max  55.75 us  miss 0  [----|-#--] [---#|----] [--#-|----] [----#----] [----|-#--] [----|#---] 
+t= 24s  ruckig avg 11.65 max  18.70 us  calc 1001  jitter max   9.10 us  wake max  55.27 us  miss 0  [----|-#--] [----|#---] [---#|----] [--#-|----] [----#----] [----|-#--] 
+t= 25s  ruckig avg 11.48 max  16.88 us  calc 1001  jitter max   9.39 us  wake max  55.11 us  miss 0  [----|#---] [----|-#--] [----|#---] [---#|----] [--#-|----] [---#|----] 
+t= 26s  ruckig avg  9.18 max  19.95 us  calc 1000  jitter max  51.81 us  wake max  98.46 us  miss 0  [----|#---] [----|-#--] [----|-#--] [----#----] [---#|----] [--#-|----] 
+t= 27s  ruckig avg 12.43 max  18.57 us  calc 1002  jitter max   8.96 us  wake max  54.92 us  miss 0  [---#|----] [----|#---] [----|-#--] [----|-#--] [----|#---] [----#----] 
+t= 28s  ruckig avg 10.57 max  47.80 us  calc 1001  jitter max  11.02 us  wake max  56.26 us  miss 0  [--#-|----] [---#|----] [----#----] [----|#---] [----|-#--] [----|-#--] 
+t= 29s  ruckig avg  8.86 max  16.84 us  calc 1000  jitter max  11.92 us  wake max  58.44 us  miss 0  [--#-|----] [--#-|----] [---#|----] [----#----] [----#----] [----|#---] 
+t= 30s  ruckig avg 10.34 max  20.97 us  calc 1002  jitter max  11.52 us  wake max  57.19 us  miss 0  [--#-|----] [--#-|----] [--#-|----] [--#-|----] [--#-|----] [--#-|----] 
+t= 31s  ruckig avg 10.42 max  16.36 us  calc 1000  jitter max   8.92 us  wake max  55.45 us  miss 0  [---#|----] [---#|----] [---#|----] [---#|----] [---#|----] [---#|----] 
+t= 32s  ruckig avg 10.03 max  15.88 us  calc 1002  jitter max   9.52 us  wake max  56.27 us  miss 0  [----|#---] [----|#---] [----|#---] [----|#---] [----|#---] [----|-#--] 
+t= 33s  ruckig avg  9.95 max  22.94 us  calc 1001  jitter max   8.22 us  wake max  54.77 us  miss 0  [----|-#--] [----|-#--] [----|-#--] [----|-#--] [----|-#--] [----|#---] 
+t= 34s  ruckig avg 12.04 max  17.39 us  calc  999  jitter max 1660.02 us  wake max 709.66 us  miss 2  [----|-#--] [----|-#--] [----|#---] [----#----] [---#|----] [---#|----] 
+t= 35s  ruckig avg  9.67 max  16.08 us  calc 1001  jitter max  26.80 us  wake max  73.22 us  miss 0  [----|-#--] [----|#---] [----#----] [---#|----] [--#-|----] [--#-|----] 
+t= 36s  ruckig avg  9.24 max  19.26 us  calc 1001  jitter max  10.06 us  wake max  57.44 us  miss 0  [----|#---] [---#|----] [--#-|----] [--#-|----] [---#|----] [----|#---] 
+t= 37s  ruckig avg 12.60 max  20.72 us  calc 1002  jitter max  10.26 us  wake max  55.63 us  miss 0  [----#----] [--#-|----] [--#-|----] [----#----] [----|-#--] [----|-#--] 
+t= 38s  ruckig avg 11.96 max  18.61 us  calc 1000  jitter max   8.98 us  wake max  55.22 us  miss 0  [---#|----] [--#-|----] [----#----] [----|-#--] [----|#---] [---#|----] 
+t= 39s  ruckig avg  9.29 max  20.33 us  calc 1002  jitter max  10.69 us  wake max  57.87 us  miss 0  [--#-|----] [---#|----] [----|#---] [----|-#--] [----#----] [--#-|----] 
+t= 40s  ruckig avg 11.34 max  17.22 us  calc 1000  jitter max   9.30 us  wake max  55.20 us  miss 0  [--#-|----] [----|#---] [----|-#--] [----#----] [--#-|----] [----#----] 
+t= 41s  ruckig avg 11.72 max  21.22 us  calc 1001  jitter max  12.79 us  wake max  59.55 us  miss 0  [---#|----] [----|-#--] [----|#---] [--#-|----] [----#----] [----|-#--] 
+t= 42s  ruckig avg  8.58 max  15.03 us  calc 1001  jitter max   9.46 us  wake max  55.90 us  miss 0  [----#----] [----|-#--] [----#----] [--#-|----] [----|#---] [----|#---] 
+t= 43s  ruckig avg 10.80 max  18.06 us  calc 1001  jitter max   7.37 us  wake max  53.65 us  miss 0  [----|#---] [----|#---] [--#-|----] [----|#---] [----|#---] [--#-|----] 
+t= 44s  ruckig avg 12.15 max  19.58 us  calc 1002  jitter max   9.87 us  wake max  57.47 us  miss 0  [----|-#--] [---#|----] [---#|----] [----|-#--] [---#|----] [---#|----] 
+t= 45s  ruckig avg 11.36 max  19.20 us  calc 1001  jitter max  21.17 us  wake max  68.17 us  miss 0  [----|-#--] [--#-|----] [----#----] [----|#---] [--#-|----] [----|-#--] 
+t= 46s  ruckig avg  8.72 max  15.27 us  calc 1000  jitter max   8.59 us  wake max  55.61 us  miss 0  [----|#---] [--#-|----] [----|-#--] [---#|----] [---#|----] [----|-#--] 
+t= 47s  ruckig avg 11.69 max  20.52 us  calc 1001  jitter max  30.22 us  wake max  76.32 us  miss 0  [----#----] [---#|----] [----|-#--] [--#-|----] [----|-#--] [---#|----] 
+t= 48s  ruckig avg 11.44 max  18.80 us  calc 1001  jitter max  14.37 us  wake max  61.19 us  miss 0  [---#|----] [----#----] [----#----] [---#|----] [----|#---] [---#|----] 
+t= 49s  ruckig avg 12.04 max  20.93 us  calc 1001  jitter max   9.81 us  wake max  55.52 us  miss 0  [--#-|----] [----|-#--] [--#-|----] [----|#---] [---#|----] [----|#---] 
+t= 50s  ruckig avg 12.13 max  18.26 us  calc 1001  jitter max   8.33 us  wake max  53.84 us  miss 0  [--#-|----] [----|-#--] [--#-|----] [----|-#--] [--#-|----] [----|-#--] 
+t= 51s  ruckig avg 11.13 max  20.54 us  calc 1002  jitter max  11.65 us  wake max  57.59 us  miss 0  [---#|----] [----|#---] [---#|----] [----#----] [----#----] [---#|----] 
+t= 52s  ruckig avg  8.50 max  16.39 us  calc 1001  jitter max  10.57 us  wake max  56.99 us  miss 0  [---#|----] [----#----] [----#----] [---#|----] [----|-#--] [--#-|----] 
+t= 53s  ruckig avg 11.28 max  20.16 us  calc 1000  jitter max  21.72 us  wake max  68.19 us  miss 0  [----|#---] [--#-|----] [----|-#--] [--#-|----] [----|#---] [----#----] 
+t= 54s  ruckig avg 11.43 max  17.26 us  calc 1002  jitter max  16.20 us  wake max  62.89 us  miss 0  [----|-#--] [--#-|----] [----|#---] [----#----] [---#|----] [----|-#--] 
+t= 55s  ruckig avg 11.52 max  17.07 us  calc 1000  jitter max   7.13 us  wake max  53.13 us  miss 0  [----|-#--] [---#|----] [---#|----] [----|-#--] [--#-|----] [----#----] 
+t= 56s  ruckig avg 10.40 max  19.58 us  calc 1001  jitter max  20.35 us  wake max  66.86 us  miss 0  [----|-#--] [----#----] [--#-|----] [----|-#--] [----#----] [--#-|----] 
+t= 57s  ruckig avg 10.13 max  18.68 us  calc 1001  jitter max   7.24 us  wake max  52.62 us  miss 0  [----|#---] [----|#---] [--#-|----] [----#----] [----|-#--] [---#|----] 
+t= 58s  ruckig avg 10.77 max  17.65 us  calc 1001  jitter max   7.55 us  wake max  53.95 us  miss 0  [----#----] [----|-#--] [----#----] [--#-|----] [----|#---] [----|-#--] 
+t= 59s  ruckig avg  9.11 max  15.96 us  calc 1001  jitter max   7.63 us  wake max  54.82 us  miss 0  [---#|----] [----|-#--] [----|#---] [--#-|----] [---#|----] [----|-#--] 
+t= 60s  ruckig avg 10.53 max  20.14 us  calc  942  jitter max   9.84 us  wake max  55.23 us  miss 0  [--#-|----] [----#----] [----|-#--] [----|#---] [--#-|----] [---#|----] 
+
+== rt_ruckig summary: 60000 releases due (60.0 s), 59999 cycles ran, 59999 new trajectories, 0 Ruckig errors
+  [us]                            min      avg      p50      p99    p99.9      max
+  ruckig update (all)            4.81    10.72    10.91    15.90    18.15    47.80
+  ruckig update (new traj)       4.81    10.72    10.91    15.90    18.15    47.80
+  ruckig update (sampling)       0.00     0.00     0.00     0.00     0.00     0.00
+  release latency               44.99    46.76    46.59    52.13    55.86   709.66
+  period jitter |dT-T|           0.00     0.94     0.41     6.17    10.42  1660.02
+  response (release->out)       50.25    57.74    57.65    65.90    73.59   721.55
+  deadline 500 us: 2 misses = 1 late + 1 releases that never ran (1 overruns); 0.0033% of releases
+  wrote 59999 rows to /data/track-hog.csv
+  host: vCPU0 (runs cpu0 = the RT loop) waited 13.6 ms for a host CPU, 1847 involuntary host preemptions

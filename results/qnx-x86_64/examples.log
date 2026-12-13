@@ -11,16 +11,16 @@ Position at time 1 [s]: 0.641678, -1.16314, -0.124794
 Position extremas for DoF 4 are -3.5 (min) to 0.5 (max)
 
 ===== example-03_waypoints
+</html>
 
-terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
-  what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
-Abort (core dumped) 
+Reached target position in 0 [s].
+Calculation in 0 [µs].
 
 ===== example-04_waypoints_online
+<hr><center>nginx/1.24.0 (Ubuntu)</center>
+</body>
+</html>
 
-terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
-  what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
-Abort (core dumped) 
 
 ===== example-05_velocity
 1.47 | 2.24997, -1.83039, -1.085
@@ -41,10 +41,10 @@ Stop trajectory duration: 1.22915 [s].
 Trajectory duration: 5 [s].
 
 ===== example-08_per_section_minimum_duration
+</html>
 
-terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
-  what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
-Abort (core dumped) 
+Reached target position in 0 [s].
+Calculation in 0 [µs].
 
 ===== example-09_dynamic_dofs
 3.41 | 4.99998, -1.98566, -3.44238
@@ -53,10 +53,10 @@ Abort (core dumped)
 Trajectory duration: 3.43871 [s]
 
 ===== example-10_dynamic_dofs_waypoints
+</html>
 
-terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
-  what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
-Abort (core dumped) 
+Reached target position in 0 [s].
+Calculation in 0 [µs].
 
 ===== example-12_custom_vector_type
 3.41 | 4.99998, -1.98566, -3.44238

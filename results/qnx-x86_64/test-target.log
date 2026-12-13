@@ -13,5 +13,5 @@ Total: 5000000
 [doctest] test cases:       15 |       15 passed | 0 failed | 0 skipped
 [doctest] assertions: 26250188 | 26250188 passed | 0 failed |
 [doctest] Status: SUCCESS!
-   20.87s real    20.83s user     0.00s system
+   21.90s real    21.56s user     0.00s system
 exit 0

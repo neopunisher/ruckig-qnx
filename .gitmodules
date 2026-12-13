@@ -1,3 +1,4 @@
 [submodule "third_party/ruckig"]
 	path = third_party/ruckig
 	url = https://github.com/pantor/ruckig
+	ignore = dirty

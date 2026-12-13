@@ -1,0 +1,7 @@
+[
+ {"hidden": "rm -rf build/x86_64 build/aarch64le"},
+ {"run": "git -C third_party/ruckig describe --tags; ls patches cmake"},
+ {"run": "source ~/qnx800/qnxsdp-env.sh >/dev/null; scripts/build.sh 2>&1 | grep -E '^(applied|already|==)|ELF'", "timeout": 600, "idle_cap": 1.0},
+ {"run": "scripts/deploy.sh x86_64"},
+ {"pause": 1.0}
+]

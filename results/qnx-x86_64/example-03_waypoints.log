@@ -8,6 +8,5 @@ t | position
 </body>
 </html>
 
-terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
-  what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
-Abort (core dumped) 
+Reached target position in 0 [s].
+Calculation in 0 [µs].

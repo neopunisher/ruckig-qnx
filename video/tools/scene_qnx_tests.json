@@ -1,0 +1,8 @@
+[
+ {"run": "uname -a"},
+ {"run": "ls bin lib"},
+ {"comment": "upstream's own test suite, 5,000,000 random trajectories (same as upstream CI)"},
+ {"run": "test-target 5000000 | tail -4", "timeout": 90, "idle_cap": 1.5},
+ {"run": "example-01_position | tail -3"},
+ {"pause": 1.0}
+]

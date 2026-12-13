@@ -1,0 +1,8 @@
+[
+ {"hidden": "slay -f rt_ruckig cpu_hog"},
+ {"comment": "CPU hog on the same core (FIFO prio 20, 5 ms busy / 5 ms idle). Loop at prio 10, below it:"},
+ {"run": "cpu_hog --duration-s 7 & sleep 1; rt_ruckig --prio 10 --duration-s 5 --quiet --no-dev | grep -E 'summary|deadline'", "timeout": 30, "idle_cap": 1.5},
+ {"comment": "the same loop at SCHED_FIFO prio 60, above the hog:"},
+ {"run": "cpu_hog --duration-s 7 & sleep 1; rt_ruckig --prio 60 --duration-s 5 --quiet --no-dev | grep -E 'summary|deadline'", "timeout": 30, "idle_cap": 1.5},
+ {"pause": 2.0}
+]

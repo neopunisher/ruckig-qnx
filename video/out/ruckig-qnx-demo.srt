@@ -1,0 +1,151 @@
+1
+00:00:03,500 --> 00:00:07,025
+Ruckig is an open-source library for online robot motion.
+
+2
+00:00:07,075 --> 00:00:12,104
+From any current position, velocity and acceleration, it computes a time-optimal,
+
+3
+00:00:12,154 --> 00:00:18,250
+jerk-limited path to a new target in microseconds, so a controller can change its mind mid-motion.
+
+4
+00:00:18,300 --> 00:00:20,319
+This project ports it to QNX 8.0.
+
+5
+00:00:21,469 --> 00:00:29,399
+The port pins upstream release 0.19.4 and builds it with the QNX SDP toolchain for x86-64 and aarch64:
+
+6
+00:00:29,449 --> 00:00:32,997
+CMake toolchain files and three small patches.
+
+7
+00:00:33,047 --> 00:00:36,361
+Not a fork, and no change to the algorithm.
+
+8
+00:00:37,511 --> 00:00:40,117
+On QNX, sockets live in libsocket.
+
+9
+00:00:40,167 --> 00:00:44,256
+QNX pairs GCC with LLVM libc++, which fooled doctest.
+
+10
+00:00:44,306 --> 00:00:50,894
+And a crash on a failed cloud request turned out to be an upstream bug, on Linux too.
+
+11
+00:00:52,044 --> 00:00:58,808
+On a QNX 8.0 target in QEMU, upstream's own test suite runs five million random trajectories,
+
+12
+00:00:58,858 --> 00:01:00,273
+as upstream CI does.
+
+13
+00:01:00,323 --> 00:01:04,742
+Fifteen of fifteen test cases and 26 million assertions pass.
+
+14
+00:01:05,892 --> 00:01:06,807
+Now real time.
+
+15
+00:01:06,857 --> 00:01:12,875
+A QNX timer pulse releases a 1 kHz loop at SCHED_FIFO priority sixty, pinned to one CPU.
+
+16
+00:01:12,925 --> 00:01:18,667
+Each cycle calls Ruckig for a six-joint arm, and every two seconds the target jumps.
+
+17
+00:01:18,717 --> 00:01:23,080
+Sampling takes under a microsecond, a full re-plan about twenty.
+
+18
+00:01:23,130 --> 00:01:23,907
+Zero misses.
+
+19
+00:01:25,057 --> 00:01:32,216
+In track mode the target moves every millisecond, so Ruckig re-plans all six joints every cycle.
+
+20
+00:01:32,266 --> 00:01:34,244
+Over sixty thousand cycles:
+
+21
+00:01:34,294 --> 00:01:36,797
+10.7 µs on average, 47.8 at worst.
+
+22
+00:01:36,847 --> 00:01:39,276
+Under five percent of the budget.
+
+23
+00:01:40,426 --> 00:01:42,562
+The setpoint is published two ways.
+
+24
+00:01:42,612 --> 00:01:45,124
+A tiny QNX resource manager, /dev/ruckig:
+
+25
+00:01:45,174 --> 00:01:50,809
+cat it to read every joint, or echo a pose into it, and the arm re-plans on the next cycle.
+
+26
+00:01:50,859 --> 00:01:56,432
+And lock-free shared memory, read here by a process that turns it into servo pulse widths.
+
+27
+00:01:57,582 --> 00:01:59,644
+What does QNX scheduling buy?
+
+28
+00:01:59,694 --> 00:02:03,285
+Add a CPU hog at priority twenty on the same core.
+
+29
+00:02:03,335 --> 00:02:08,746
+Below it, at priority ten, the loop loses forty-five percent of its cycles.
+
+30
+00:02:08,796 --> 00:02:10,056
+At priority sixty:
+
+31
+00:02:10,106 --> 00:02:10,930
+zero misses.
+
+32
+00:02:15,982 --> 00:02:21,098
+Over sixty-second runs, zero of 60,000 releases missed at priority sixty with the hog.
+
+33
+00:02:21,148 --> 00:02:26,323
+The rare outliers left come from the VM's host, and we measure them from the host side.
+
+34
+00:02:27,473 --> 00:02:32,989
+Patches, results and a draft upstream pull request are in the repository.
+
+35
+00:02:33,039 --> 00:02:33,370
+Next:
+
+36
+00:02:33,420 --> 00:02:37,869
+the aarch64 build on a Raspberry Pi 5, driving real servos.
+
+37
+00:02:37,919 --> 00:02:38,936
+Ruckig on QNX.
+
+38
+00:02:38,986 --> 00:02:40,461
+Thanks for watching.

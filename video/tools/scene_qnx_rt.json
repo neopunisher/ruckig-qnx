@@ -1,0 +1,6 @@
+[
+ {"hidden": "slay -f rt_ruckig cpu_hog; rm -f /data/*.csv"},
+ {"comment": "1 kHz loop: timer pulse -> Ruckig<6>::update() -> setpoint. SCHED_FIFO 60 on cpu 0"},
+ {"run": "rt_ruckig --duration-s 10", "timeout": 40},
+ {"pause": 2.5}
+]

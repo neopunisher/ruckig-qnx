@@ -1,0 +1,12 @@
+[
+ {"hidden": "slay -f rt_ruckig cpu_hog"},
+ {"bg": "rt_ruckig --duration-s 40 --quiet --retarget-s 100"},
+ {"hidden": "sleep 2"},
+ {"comment": "rt_ruckig is running in the background. Its setpoint, through the /dev/ruckig resource manager:"},
+ {"run": "cat /dev/ruckig"},
+ {"comment": "command a new pose (rad); Ruckig re-plans from the current motion on the next cycle"},
+ {"run": "echo '1.5 -1.0 1.2 0.8 -0.6 2.0' > /dev/ruckig; sleep 0.4; cat /dev/ruckig"},
+ {"comment": "a consumer process reads the shared-memory setpoint -> servo pulse widths (us)"},
+ {"run": "setpoint_follow --count 6 --print-ms 250"},
+ {"pause": 1.0}
+]

@@ -276,13 +276,12 @@ static void *reporter(void *)
         size_t n = n_samples.load(std::memory_order_acquire);
         if (n <= last)
             continue;
-        double cmax = 0, csum = 0, wmax = 0, jmax = 0;
+        double cmax = 0, csum = 0, jmax = 0;
         unsigned miss = 0, calc = 0;
         for (size_t i = last; i < n; i++) {
             const Sample &s = samples[i];
             csum += s.compute_ns;
             cmax = std::max(cmax, double(s.compute_ns));
-            wmax = std::max(wmax, double(s.wake_ns));
             if (i > 0)
                 jmax = std::max(jmax, std::fabs(double(s.interval_ns) - double(cfg.period_ns)));
             miss += ((s.flags & 2) != 0) + s.skipped;
@@ -291,19 +290,19 @@ static void *reporter(void *)
         const Sample &cur = samples[n - 1];
         char bars[DOFS * 12 + 1];
         char *b = bars;
-        for (size_t j = 0; j < DOFS; j++) { // one 9-char bar per joint, ● marks the position in its range
-            int k = int(std::lround((cur.pos[j] - PMIN[j]) / (PMAX[j] - PMIN[j]) * 8.0));
-            k = std::clamp(k, 0, 8);
+        for (size_t j = 0; j < DOFS; j++) { // one 7-char bar per joint, # marks the position in its range
+            int k = int(std::lround((cur.pos[j] - PMIN[j]) / (PMAX[j] - PMIN[j]) * 6.0));
+            k = std::clamp(k, 0, 6);
             *b++ = '[';
-            for (int c = 0; c < 9; c++)
-                *b++ = c == k ? '#' : (c == 4 ? '|' : '-');
+            for (int c = 0; c < 7; c++)
+                *b++ = c == k ? '#' : (c == 3 ? '|' : '-');
             *b++ = ']';
             *b++ = ' ';
         }
         *b = '\0';
-        printf("t=%3.0fs  ruckig avg %5.2f max %6.2f us  calc %4u  jitter max %6.2f us  wake max %6.2f us  miss %u  %s\n",
-               double(cur.release_ns - t_start_ns) * 1e-9 + 0.0005, csum / double(n - last) / 1000.0, cmax / 1000.0, calc, jmax / 1000.0, wmax / 1000.0, miss,
-               bars);
+        printf("t=%3.0fs  ruckig avg %5.2f max %6.2f us  new traj %3u  jitter max %7.2f us  miss %4u  %s\n",
+               double(cur.release_ns - t_start_ns) * 1e-9 + 0.0005, csum / double(n - last) / 1000.0, cmax / 1000.0,
+               calc, jmax / 1000.0, miss, bars);
         fflush(stdout);
         last = n;
     }
@@ -587,7 +586,10 @@ int main(int argc, char **argv)
                 fprintf(f, ",%.5f", s.target[j]);
             fputc('\n', f);
         }
-        fclose(f);
+        if (ferror(f) | fclose(f)) { // e.g. a full /data partition
+            fprintf(stderr, "rt_ruckig: writing %s failed: %s\n", cfg.csv, strerror(errno));
+            return 1;
+        }
         printf("  wrote %zu rows to %s\n", n, cfg.csv);
     }
     return errors ? 1 : 0;
