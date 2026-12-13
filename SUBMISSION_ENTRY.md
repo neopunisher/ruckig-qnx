@@ -1,7 +1,7 @@
 # Devpost entry text: ruckig-qnx
 
 Paste-ready text for the Devpost form. Numbers come from the **QNX 8.0** runs in `results/qnx-x86_64/` and
-`results/demo/` (Dec 13, 2026). Fill `[[REPO URL]]` and `[[YOUTUBE URL]]`. Leave `[[UPSTREAM PR URL - none yet]]` empty or
+`results/demo/` (Dec 13, 2026). Fill `[[YOUTUBE URL]]`. Leave `[[UPSTREAM PR URL - none yet]]` empty or
 write "none yet".
 
 ---
@@ -141,7 +141,7 @@ inside QNX.
 
 ## Links
 
-- Code (public, MIT): [[REPO URL]]
+- Code (public, MIT): https://github.com/neopunisher/ruckig-qnx
 - Demo video (YouTube, public, under 3 minutes): [[YOUTUBE URL]]
 - Upstream project: <https://github.com/pantor/ruckig>
 - Upstream pull request: [[UPSTREAM PR URL - none yet]]
@@ -161,9 +161,8 @@ inside QNX.
 
 ## Carter must confirm
 
-- [ ] Create a **new** public repo under CarterCole (not a fork), push this directory **with the submodule**
-      (`third_party/ruckig` → `https://github.com/pantor/ruckig` @ `v0.19.4`), and check that the MIT license shows in the About section.
-- [ ] Fill `[[REPO URL]]` and `[[YOUTUBE URL]]`; decide on `[[UPSTREAM PR URL - none yet]]` (open the PR from `docs/UPSTREAM.md`, or write "none yet"); search for `[[` before submitting.
+- [x] Public repo created and pushed: https://github.com/neopunisher/ruckig-qnx (MIT license detected by GitHub).
+- [ ] Fill `[[YOUTUBE URL]]`; decide on `[[UPSTREAM PR URL - none yet]]` (open the PR from `docs/UPSTREAM.md`, or write "none yet"); search for `[[` before submitting.
 - [ ] Video (`video/out/ruckig-qnx-demo.mp4`) uploaded **public** on YouTube; it is under 3:00 and shows QNX 8.0 running (`uname -a`).
 - [ ] Category: Open-Source Contribution & Ports.
 - [ ] Submitted by Tue Dec 15, 1:00 PM CT.
