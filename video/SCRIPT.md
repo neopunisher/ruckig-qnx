@@ -1,6 +1,6 @@
 # ruckig-qnx demo video: script and how it was made
 
-Output: `video/out/ruckig-qnx-demo.mp4` (1920x1080, H.264 + AAC, **2:41**). Captions are burned in, and the same text
+Output: `video/out/ruckig-qnx-demo.mp4` (1920x1080, H.264 + AAC, **2:41**; built locally, published on YouTube, not kept in git). Captions are burned in, and the same text
 is in `video/out/ruckig-qnx-demo.srt`, which can be uploaded to YouTube as a caption track.
 
 Everything on screen is real. The terminal output was recorded in the QNX 8.0 guest (QEMU/KVM) over ssh, plus the

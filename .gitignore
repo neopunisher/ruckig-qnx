@@ -5,3 +5,4 @@ video/out/build/
 __pycache__/
 *.pyc
 .venv/
+video/out/*.mp4

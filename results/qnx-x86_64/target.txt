@@ -6,6 +6,6 @@ Processor1: 8848946 AMD-Zen2-Ryzen-3xxx Stepping 0 3792MHz FPU
 Processor2: 8848946 AMD-Zen2-Ryzen-3xxx Stepping 0 3792MHz FPU 
 # host
 Sun Dec 13 03:11:46 AM UTC 2026
-cc: targets available in /home/carter/qnx800/host/linux/x86_64/etc/qcc:
+cc: targets available in ~/qnx800/host/linux/x86_64/etc/qcc:
 	12.2.0,gcc_ntox86_64_gpp
 	12.2.0,gcc_ntox86_64_cxx
