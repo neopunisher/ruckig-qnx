@@ -1,0 +1,71 @@
+
+===== example-01_position
+3.41 | 4.99998, -1.98566, -3.44238
+3.42 | 5, -1.99065, -3.46249
+3.43 | 5, -1.99564, -3.48256
+Trajectory duration: 3.43871 [s].
+
+===== example-02_position_offline
+Trajectory duration: 3.84147 [s].
+Position at time 1 [s]: 0.641678, -1.16314, -0.124794
+Position extremas for DoF 4 are -3.5 (min) to 0.5 (max)
+
+===== example-03_waypoints
+
+terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
+  what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
+Abort (core dumped) 
+
+===== example-04_waypoints_online
+
+terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
+  what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
+Abort (core dumped) 
+
+===== example-05_velocity
+1.47 | 2.24997, -1.83039, -1.085
+1.48 | 2.24999, -1.83541, -1.10011
+1.49 | 2.25, -1.84042, -1.11518
+Trajectory duration: 1.5 [s].
+
+===== example-06_stop
+1.2 | 2.25774, -1.25287, -0.480798
+1.21 | 2.25777, -1.25287, -0.480798
+1.22 | 2.25778, -1.25287, -0.480798
+Stop trajectory duration: 1.22915 [s].
+
+===== example-07_minimum_duration
+4.98 | -4.99999, -1.99, -3.4599
+4.99 | -5, -1.995, -3.47998
+5 | -5, -2, -3.5
+Trajectory duration: 5 [s].
+
+===== example-08_per_section_minimum_duration
+
+terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
+  what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
+Abort (core dumped) 
+
+===== example-09_dynamic_dofs
+3.41 | 4.99998, -1.98566, -3.44238
+3.42 | 5, -1.99065, -3.46249
+3.43 | 5, -1.99564, -3.48256
+Trajectory duration: 3.43871 [s]
+
+===== example-10_dynamic_dofs_waypoints
+
+terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
+  what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
+Abort (core dumped) 
+
+===== example-12_custom_vector_type
+3.41 | 4.99998, -1.98566, -3.44238
+3.42 | 5, -1.99065, -3.46249
+3.43 | 5, -1.99564, -3.48256
+Trajectory duration: 3.43871 [s].
+
+===== example-13_custom_vector_type_dynamic_dofs
+3.41 | 4.99998, -1.98566, -3.44238
+3.42 | 5, -1.99065, -3.46249
+3.43 | 5, -1.99564, -3.48256
+Trajectory duration: 3.43871 [s].

@@ -1,0 +1,13 @@
+t | position
+[ruckig] calculate trajectory via cloud API.
+[ruckig] could not reach cloud API server, error code: 502 <html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx/1.24.0 (Ubuntu)</center>
+</body>
+</html>
+
+terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
+  what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
+Abort (core dumped) 

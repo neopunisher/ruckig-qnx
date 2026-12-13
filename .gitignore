@@ -1,0 +1,7 @@
+build/
+image/
+video/work/
+video/out/build/
+__pycache__/
+*.pyc
+.venv/

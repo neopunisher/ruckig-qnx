@@ -1,0 +1,11 @@
+# target
+QNX ruckig-qnx 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
+CPU:X86_64 Release:8.0.0  FreeMem:1870MB/2047MB BootTime:Dec 13 02:44:02 UTC 2026
+Processes: 22, Threads: 126
+Processor1: 8848946 AMD-Zen2-Ryzen-3xxx Stepping 0 3792MHz FPU 
+Processor2: 8848946 AMD-Zen2-Ryzen-3xxx Stepping 0 3792MHz FPU 
+# host
+Sun Dec 13 02:48:49 AM UTC 2026
+cc: targets available in /home/carter/qnx800/host/linux/x86_64/etc/qcc:
+	12.2.0,gcc_ntox86_64_gpp
+	12.2.0,gcc_ntox86_64_cxx

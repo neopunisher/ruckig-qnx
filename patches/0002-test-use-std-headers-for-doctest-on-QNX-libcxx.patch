@@ -1,0 +1,16 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 7e56334..430af79 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -66,6 +66,11 @@ if(BUILD_TESTS)
+   add_library(test-dependencies INTERFACE)
+   target_link_libraries(test-dependencies INTERFACE ruckig)
+   target_include_directories(test-dependencies INTERFACE third_party)
++  if(CMAKE_SYSTEM_NAME STREQUAL "QNX")
++    # QNX SDP 8.0 pairs GCC with LLVM libc++ (std::__2). doctest only detects libc++ under clang,
++    # so with GCC it forward-declares std::ostream & co. and clashes with libc++'s inline namespace.
++    target_compile_definitions(test-dependencies INTERFACE DOCTEST_CONFIG_USE_STD_HEADERS)
++  endif()
+   if(MSVC)
+     target_compile_options(test-dependencies INTERFACE /W4)
+   else()

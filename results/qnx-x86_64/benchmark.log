@@ -1,0 +1,7 @@
+Ruckig size: 6400 Byte
+Trajectory<3> size: 96 Byte
+---
+Benchmark for 7 DoFs on 32768 trajectories
+Average Calculation Duration 9.24141 pm 0.119435 [µs]
+Worst Calculation Duration 195.731 pm 373.455 [µs]
+End-to-end Calculation Duration 10.6393 pm 0.124943 [µs]
