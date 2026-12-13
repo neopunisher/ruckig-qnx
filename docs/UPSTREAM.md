@@ -1,6 +1,20 @@
-# Upstream contribution plan (draft, not opened)
+# Upstream contribution status
 
-Nothing has been sent upstream yet. This is what a pull request to <https://github.com/pantor/ruckig> would contain.
+Upstream: <https://github.com/pantor/ruckig>. Our fork for pull requests: <https://github.com/neopunisher/ruckig>.
+
+| patch | upstream status |
+|---|---|
+| `0001` link `libsocket` on QNX | **already merged upstream** in [pantor/ruckig#274](https://github.com/pantor/ruckig/pull/274) (Nov 30, 2026, another contributor). It is the same change, found independently. It is on `main` but not in a release yet, so this port still applies it to v0.19.4 |
+| `0002` `DOCTEST_CONFIG_USE_STD_HEADERS` on QNX | **already merged upstream** in the same PR #274 |
+| `0003` cloud client: `Result::Error` instead of a `type_error` abort | **opened as [pantor/ruckig#278](https://github.com/pantor/ruckig/pull/278)** (Dec 13, 2026): branch `fix-cloud-client-null-response` on current `main`, tested on Linux (14/14 test cases, 26,250,173 assertions) and on QNX 8.0 |
+
+When a release contains #274 and #278, `scripts/apply-patches.sh` can move to that tag and `patches/` can go.
+The rest of this file is the plan as originally drafted. Its PR 1 turned out to be #274 already.
+
+
+## Original draft
+
+This is what the pull requests to <https://github.com/pantor/ruckig> were planned to contain.
 It is kept small, so each part can be reviewed alone.
 
 ## PR 1: "Build on QNX (QNX SDP 8.0)"

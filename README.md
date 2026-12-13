@@ -44,7 +44,7 @@ Category: **Open-Source Contribution & Ports**. Upstream: <https://github.com/pa
 | `results/demo/` | the four 60 s `rt_ruckig` runs (logs, per-cycle CSVs) and `summary.md` |
 | `tools/plot_results.py` | charts in `docs/img/` from those CSVs |
 | `docs/PORTING.md` | every change and every check, with the errors they fix |
-| `docs/UPSTREAM.md` | the upstream pull request this would become (not opened yet) |
+| `docs/UPSTREAM.md` | upstream status: QNX build fix already merged upstream (pantor/ruckig#274); our cloud-client fix opened as [pantor/ruckig#278](https://github.com/pantor/ruckig/pull/278) |
 | `video/` | demo video script and the tools that made it |
 
 ## Build and run

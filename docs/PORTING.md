@@ -35,6 +35,10 @@ CMake already knows QNX (`Platform/QNX.cmake`, compiler id `QCC`). The toolchain
 
 It refuses to configure unless `qnxsdp-env.sh` has been sourced (`QNX_HOST` and `QNX_TARGET` set).
 
+> **Upstream status:** patches 0001 and 0002 are the same changes upstream merged on `main` in
+> [pantor/ruckig#274](https://github.com/pantor/ruckig/pull/274) (Nov 30, 2026), after v0.19.4. Patch 0003 is open as
+> [pantor/ruckig#278](https://github.com/pantor/ruckig/pull/278). See `docs/UPSTREAM.md`.
+
 ## Patch 0001: `libsocket` for the cloud client
 
 Ruckig's cloud client (`src/ruckig/cloud_client.cpp`, which uses `cpp-httplib`) calculates Ruckig Pro features (waypoints,

@@ -1,8 +1,7 @@
 # Devpost entry text: ruckig-qnx
 
 Paste-ready text for the Devpost form. Numbers come from the **QNX 8.0** runs in `results/qnx-x86_64/` and
-`results/demo/` (Dec 13, 2026). Fill `[[YOUTUBE URL]]`. Leave `[[UPSTREAM PR URL - none yet]]` empty or
-write "none yet".
+`results/demo/` (Dec 13, 2026). Fill `[[YOUTUBE URL]]`.
 
 ---
 
@@ -18,7 +17,10 @@ A QNX 8.0 port of Ruckig, the open-source online trajectory generator. Upstream'
 
 - **Open-Source Contribution & Ports.**
 - Upstream project: <https://github.com/pantor/ruckig> (MIT), ported at tag **v0.19.4**.
-- Upstream pull request: [[UPSTREAM PR URL - none yet]]. The PR is drafted in `docs/UPSTREAM.md` and has not been opened.
+- Upstream pull request: https://github.com/pantor/ruckig/pull/278 (the cloud-client crash fix, patch 0003; open, awaiting review).
+- Credit where due: upstream had already merged an equivalent QNX build fix on Nov 30, 2026
+  (pantor/ruckig#274 by another contributor, the same two CMake changes as our patches 0001 and 0002). It is on `main` but
+  not in a release yet, so this port pins v0.19.4 and applies them as patches. See `docs/UPSTREAM.md`.
 - This is a separate project from Carter's other entries (/dev/llm, Jitterscope). It shares no code with them; only the
   QEMU runner scripts follow the same pattern.
 
@@ -132,7 +134,8 @@ inside QNX.
 
 - Run the aarch64le build on a **Raspberry Pi 5 with QNX 8.0** and drive real servos from the shared-memory setpoint
   (`setpoint_follow` already computes the pulse widths).
-- Open the upstream PRs drafted in `docs/UPSTREAM.md` (CMake for QNX + docs, the cloud-client fix) and the doctest detection fix.
+- Get the cloud-client fix (pantor/ruckig#278) merged, move the pin to the first release that has #274 and #278, and drop the patches.
+- Suggest the GCC + libc++ detection fix to doctest itself.
 - Use waypoints and position limits from the shared memory interface, and a `/dev/ruckig` command for velocity mode.
 
 ## Built with
@@ -144,7 +147,7 @@ inside QNX.
 - Code (public, MIT): https://github.com/neopunisher/ruckig-qnx
 - Demo video (YouTube, public, under 3 minutes): [[YOUTUBE URL]]
 - Upstream project: <https://github.com/pantor/ruckig>
-- Upstream pull request: [[UPSTREAM PR URL - none yet]]
+- Upstream pull request: https://github.com/pantor/ruckig/pull/278
 
 ## QNX evidence (where reviewers can verify the QNX connection)
 
@@ -162,7 +165,8 @@ inside QNX.
 ## Carter must confirm
 
 - [x] Public repo created and pushed: https://github.com/neopunisher/ruckig-qnx (MIT license detected by GitHub).
-- [ ] Fill `[[YOUTUBE URL]]`; decide on `[[UPSTREAM PR URL - none yet]]` (open the PR from `docs/UPSTREAM.md`, or write "none yet"); search for `[[` before submitting.
+- [x] Upstream PR opened: https://github.com/pantor/ruckig/pull/278.
+- [ ] Fill `[[YOUTUBE URL]]`; search for `[[` before submitting.
 - [ ] Video (`video/out/ruckig-qnx-demo.mp4`) uploaded **public** on YouTube; it is under 3:00 and shows QNX 8.0 running (`uname -a`).
 - [ ] Category: Open-Source Contribution & Ports.
 - [ ] Submitted by Tue Dec 15, 1:00 PM CT.
